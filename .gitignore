@@ -1,0 +1,23 @@
+# Strictly block Nikon firmware images, extracted modules, and cryptographic keys
+*.bin
+*.bi
+*.dec
+*.raw
+*.NEF
+*.nef
+key.json
+sig_*.json
+
+# Local working / build / simulation outputs
+out/
+release/
+runs/
+qemu_verify/
+unpacked*/
+firmware/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
